@@ -1,0 +1,171 @@
+
+    body {
+         margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Arial', sans-serif;
+        background: #e6aee0;
+        background: radial-gradient(circle, rgba(230, 174, 224, 1) 0%, rgba(226, 186, 247, 1) 40%, rgba(255, 255, 255, 0.94) 100%);
+        color: #2c0303;
+        line-height:1.6;
+    }
+    header{
+        background: linear-gradient(135deg,#cfb1f1 50%,#6e4177 50%);
+        color: white;
+        padding: 1rem;
+    }
+a{
+    color:white;
+    text-decoration: none;
+}
+p{
+     background: linear-gradient(135deg,#cfb1f1 50%,#6e4177 50%);
+        color: white;
+        border-radius:  10px;
+    margin-bottom:1rem;
+    text-align:justify;
+}
+table{
+    text-align: center;
+}
+.HistoryText{
+   background: linear-gradient(135deg,#cfb1f1 50%,#6e4177 50%);
+        color: white;
+        border-radius:  10px;
+    margin-bottom:1rem;
+    text-align:justify; 
+}
+.MainText{
+       background: linear-gradient(135deg,#cfb1f1 50%,#6e4177 50%);
+        color: white;
+        border-radius:  10px;
+    margin-bottom:1rem;
+    text-align:justify; 
+}
+.MainPic{ 
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   justify-content: center;
+    object-fit:cover;
+}
+.MainPic1{ 
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   justify-content: center;
+    object-fit:cover;
+}
+.InfPic{
+     display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   justify-content: center;
+    object-fit:cover;
+}
+.InfPic1{
+     display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   justify-content: center;
+    object-fit:cover;
+}
+.MainPhoto{
+     display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+   justify-content: center;
+    object-fit:cover;
+}
+.DevText{
+     display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+   justify-content: center;
+   text-align: center;
+   align-items: center;
+   justify-items: center;
+    object-fit:cover;
+}
+.DevText p{
+     background: linear-gradient(135deg,#cfb1f1 50%,#6e4177 50%);
+        color: white;
+        border: solid #6e4177;
+        border-radius:  10px;
+    margin-bottom:1rem;
+    text-align:center;
+    width: 80%;
+    height: 300px;
+    place-items:center;
+    vertical-align: middle;
+    justify-items: center;
+    transition: 1s;
+    font-size: 16px;
+}
+.DevText img{
+    width: 300px;
+    height: 300px;
+    transition: 1s;
+    padding:10px;
+    border:solid #6e4177;
+    border-radius:25px;
+    box-sizing: border-box;
+}
+img {
+     width:550;
+    height: 550;
+    transition: 1s;
+    padding:10px;
+}
+img:hover{
+    transform: scale(1.04);
+}
+.DevText p:hover{
+    transform: scale(1.04);
+}
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #6e4177;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cfb1f1;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6e4177;
+    box-shadow: 0 0 5px rgba(230, 174, 224, 1);
+}
+
+button {
+    background-color: #6e4177;
+    color: #cfb1f1;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+button:hover {
+    background-color: #6e4177;
+}
+
+button:active {
+    transform: translateY(1px);
+}
